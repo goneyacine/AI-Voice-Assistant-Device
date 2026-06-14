@@ -35,7 +35,7 @@ On top of the voice assistant, the device also shows the current time (synced vi
 *INMP441 microphone connected via I2S*
 
 ![TFT screen](images/tft_screen.jpg)
-*1.8" TFT color screen displaying user messages and AI responses*
+*TFT color screen displaying user messages and AI responses*
 
 ## Software used
 
